@@ -1,0 +1,8 @@
+3 split tests passed
+2 civil aggregation tests passed
+3 crypto tests passed
+JavaScript syntax check: PASS.
+Chromium file navigation: ERR_BLOCKED_BY_ADMINISTRATOR; browser regression NOT completed.
+Password rotation UI, migration, print, offline PWA and mobile: NOT tested end-to-end.
+Civil calendar totals are not statutory payroll allocation. Weekly/monthly legal allocation remains incomplete.
+2027 NHI full table and tax withholding table remain unverified.
